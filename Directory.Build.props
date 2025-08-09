@@ -1,0 +1,13 @@
+<Project>
+  <PropertyGroup>
+    <!-- Shared output folder for all projects -->
+    <OutputPath>$(SolutionDir)bin\$(Configuration)\</OutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Copy all JSON files from all projects -->
+    <None Update="*.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+</Project>
